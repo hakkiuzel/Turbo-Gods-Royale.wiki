@@ -1,2 +1,2 @@
 Welcome to the Turbo-Gods-Royale wiki!
-![](https://ibb.co/BT3VBhg)
+ ![](https://i.ibb.co/P1jZg25/turbogods.png)
