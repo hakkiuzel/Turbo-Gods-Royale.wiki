@@ -3,11 +3,9 @@ Welcome to the Turbo-Gods-Royale wiki!
 
 Download for Windows:[https://github.com/hakkiuzel/Turbo-Gods-Royale/blob/master00/WindowsBuild.zip](https://github.com/hakkiuzel/Turbo-Gods-Royale/blob/master00/WindowsBuild.zip)
 
-In order to start a match atleast 2 clients have to be logged in to the same lobby!
+**In order to start a match atleast 2 clients have to be logged in to the same lobby!**
 
-After logging in please wait approximately 10 secs
+**After logging in please wait approximately 10 secs**
 
-
-Enjoy!
 
  
